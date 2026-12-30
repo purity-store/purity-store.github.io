@@ -1,1 +1,0 @@
-# purity-store.github.io
